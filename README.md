@@ -12,7 +12,4 @@ Hi, I am Hiten Janjua an IT undergrad at Dr.B.R. Ambedkar National Institute of 
 ![](https://streak-stats.demolab.com/?user=HitenJanjua&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=HitenJanjua&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
----
-[![](https://komarev.com/ghpvc/?username=HitenJanjua&icon=0&color=1)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
